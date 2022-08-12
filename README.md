@@ -30,6 +30,6 @@ Contributors:
 - Franciscus van der Linden
 - Zheng Qu
 
-You may report any issues with using the [Issues](../../issues) button.
+## Github link
 
-Contributions in shape of [Pull Requests](../../pulls) are always welcome.
+For more information, see https://github.com/dzimmer/PlanarMechanics
